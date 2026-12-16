@@ -1,0 +1,1 @@
+import{j as e,L as t}from"./index-BlOfE_jG.js";import{P as a,a as s}from"./page-D0CNNA_h.js";import"./index-CWFtaGDg.js";const l=()=>e.jsxs(a,{title:"Philly Mah-Jawn Mahjong Club",children:[e.jsx(s,{text:"Page Not Found"}),e.jsx("div",{className:"flex justify-center my-12",children:e.jsx(t,{className:"text-xl",href:"/",children:"Go to home"})})]});export{l as default};
