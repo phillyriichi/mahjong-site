@@ -1,0 +1,1 @@
+import{f as e}from"./chunk-ICU6NNET-Ca0WDMfj.js";import{r as l,E as s,j as v}from"./index-BlzOAW_f.js";var d=l.forwardRef(function(o,i){var r,a;const t=s(),n=(a=(r=o.validationBehavior)!=null?r:t?.validationBehavior)!=null?a:"native";return v.jsx(e,{...o,ref:i,validationBehavior:n})});export{d as F};
